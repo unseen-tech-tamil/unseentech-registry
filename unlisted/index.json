@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "recipes": [
+    {
+      "id": "ffmpeg__ffmpeg",
+      "name": "Extract audio",
+      "summary": "Pull the sound out of a video on your phone and save it as an M4A audio file — music, a talk, a lecture.",
+      "category": "media",
+      "runtime": "binary",
+      "mode": "cli",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "c1fee869988b2a4b464803ae373dc0c82007faf1dcbd47c82bb15e0ed927850e"
+    },
+    {
+      "id": "stirling-tools__stirling-pdf",
+      "name": "Stirling PDF",
+      "summary": "Merge, split, rotate, compress and convert PDFs — the popular open-source Stirling PDF, running entirely on your phone (nothing is uploaded…",
+      "category": "pdf",
+      "runtime": "java",
+      "mode": "webview",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "a8233dcc44ded8acdf7bae15253cbb6948656af8b847a8dbdda941bb12ca6f82"
+    },
+    {
+      "id": "tiddlywiki__tiddlywiki5",
+      "name": "TiddlyWiki",
+      "summary": "A personal notebook and wiki that runs fully offline on your phone: write notes, link and tag them, search everything.",
+      "category": "productivity",
+      "runtime": "node",
+      "mode": "webview",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "6737eed181c92f9587c4687c81b07ec48210bb144aea3f06eecdc3f2704778c5"
+    }
+  ]
+}

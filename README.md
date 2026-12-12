@@ -35,3 +35,18 @@ Not sure how to write one? Open a **Recipe request** issue with the GitHub URL.
 
 Recipes run code on people's phones. Maintainers review every command. Report a suspicious
 recipe by opening an issue (keep details minimal); it will be removed first and investigated after.
+
+## Unlisted recipes
+
+`unlisted/` holds finished recipes whose episode is not out yet. Public app releases list only
+`recipes/` (`recipes/index.json`); developer builds (CI debug APKs) also list `unlisted/`
+(`unlisted/index.json`), so every tool can be tested before it goes public. To release one, move it
+back:
+
+```bash
+git mv unlisted/<owner>__<name>.json recipes/
+node tools/registry-cli.mjs index recipes recipes/index.json
+node tools/registry-cli.mjs index unlisted unlisted/index.json
+```
+
+Then add the tool to the launcher website's home page list (`apps/web/src/app/page.tsx`).

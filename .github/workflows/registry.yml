@@ -21,17 +21,20 @@ jobs:
         with:
           node-version: 26.13.1
       - run: node tools/registry-cli.mjs validate recipes
+      - run: node tools/registry-cli.mjs validate unlisted
       - run: node tools/registry-cli.mjs paginate videos.json pages
       # Catalog index with a sha256 per recipe (app verifies CDN copies against it, feature 002).
       - run: node tools/registry-cli.mjs index recipes recipes/index.json
+      # Ready tools whose episode is not out yet: only developer builds of the app read this index.
+      - run: node tools/registry-cli.mjs index unlisted unlisted/index.json
       - name: Index must be up to date in pull requests
         if: github.event_name == 'pull_request'
-        run: git diff --exit-code -- recipes/index.json || { echo "::error::run 'node tools/registry-cli.mjs index recipes recipes/index.json' and commit"; exit 1; }
+        run: git diff --exit-code -- recipes/index.json unlisted/index.json || { echo "::error::run 'node tools/registry-cli.mjs index recipes recipes/index.json' (and the same for unlisted) and commit"; exit 1; }
       - if: github.event_name == 'push'
         run: |
           git config user.name "registry-bot"
           git config user.email "registry-bot@users.noreply.github.com"
-          git add pages recipes/index.json
+          git add pages recipes/index.json unlisted/index.json
           git diff --cached --quiet || { git commit -m "chore(registry): regenerate pages and index [skip ci]"; git push; }
       # jsDelivr caches @main for up to 12 h; the app falls back to it when raw GitHub is blocked
       # (some mobile networks), so new/changed recipes would stay invisible. Purge what changed.
@@ -41,11 +44,11 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: |
           if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
-            changed=$(git diff --name-only "$BEFORE" HEAD -- recipes pages videos.json)
+            changed=$(git diff --name-only "$BEFORE" HEAD -- recipes unlisted pages videos.json)
           else
-            changed=$(git ls-files recipes pages videos.json)
+            changed=$(git ls-files recipes unlisted pages videos.json)
           fi
-          for path in recipes/index.json $changed; do
+          for path in recipes/index.json unlisted/index.json $changed; do
             [ -f "$path" ] || continue
             curl -fsS --retry 2 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${path}" > /dev/null \
               && echo "purged $path" || echo "::warning::could not purge $path"
