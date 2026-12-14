@@ -8710,9 +8710,16 @@ addFormats(ajv);
 ajv.addSchema(videoSchema);
 function run(fn, data) {
   const valid = fn(data);
+  const found = fn.errors ?? [];
   return {
     valid,
-    errors: (fn.errors ?? []).map((e) => `${e.instancePath || "/"} ${e.message ?? "is invalid"}`)
+    errors: found.map((e) => `${e.instancePath || "/"} ${e.message ?? "is invalid"}`),
+    details: found.map((e) => ({
+      path: e.instancePath,
+      keyword: e.keyword,
+      params: e.params,
+      message: e.message ?? "is invalid"
+    }))
   };
 }
 var recipeFn = ajv.compile(recipeSchema);
