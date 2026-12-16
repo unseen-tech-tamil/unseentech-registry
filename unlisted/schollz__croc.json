@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "schollz__croc",
+  "name": "croc: send a file",
+  "description": "Send a file straight to another phone or computer with a code phrase. The file is end-to-end encrypted; croc's public relay only passes it along. Needs the internet. The other device receives it with croc and the same code phrase.",
+  "owner": "schollz",
+  "repo": "croc",
+  "category": "files",
+  "runtime": "binary",
+  "min_ram_mb": 128,
+  "min_storage_mb": 10,
+  "verified": false,
+  "play_compatible": false,
+  "offline_capable": false,
+  "execution": {
+    "mode": "cli",
+    "output_subdirectory": "croc"
+  },
+  "setup": {
+    "install_commands": [
+      "command -v croc >/dev/null || { echo 'croc needs app version 0.3.0 or newer. Please update the app.'; exit 1; }"
+    ]
+  },
+  "inputs": [
+    {
+      "key": "FILE",
+      "label": "File to send",
+      "type": "file",
+      "required": true,
+      "accept": ["*/*"]
+    },
+    {
+      "key": "CODE",
+      "label": "Code phrase (3 random words, 6+ characters)",
+      "type": "text",
+      "required": true,
+      "placeholder": "mango-river-4721"
+    }
+  ],
+  "start": {
+    "command": "croc --yes --ignore-stdin --no-update-check send --code {{CODE}} {{FILE}}"
+  }
+}

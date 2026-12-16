@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "schollz__croc-receive",
+  "name": "croc: receive a file",
+  "description": "Receive a file sent with croc from another phone or computer: type the code phrase the sender shows. End-to-end encrypted; needs the internet. Saved to Downloads › croc.",
+  "owner": "schollz",
+  "repo": "croc",
+  "category": "files",
+  "runtime": "binary",
+  "min_ram_mb": 128,
+  "min_storage_mb": 10,
+  "verified": false,
+  "play_compatible": false,
+  "offline_capable": false,
+  "execution": {
+    "mode": "cli",
+    "output_subdirectory": "croc"
+  },
+  "setup": {
+    "install_commands": [
+      "command -v croc >/dev/null || { echo 'croc needs app version 0.3.0 or newer. Please update the app.'; exit 1; }"
+    ]
+  },
+  "inputs": [
+    {
+      "key": "CODE",
+      "label": "Code phrase from the sender",
+      "type": "text",
+      "required": true,
+      "placeholder": "mango-river-4721"
+    }
+  ],
+  "start": {
+    "command": "CROC_SECRET={{CODE}} croc --yes --ignore-stdin --no-update-check --overwrite --out {{OUTPUT_DIR}}"
+  }
+}

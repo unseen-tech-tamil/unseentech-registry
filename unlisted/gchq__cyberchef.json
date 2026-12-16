@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "gchq__cyberchef",
+  "name": "CyberChef",
+  "description": "The Cyber Swiss Army Knife: encode, decode, hash, compress and convert text and files — over 400 operations, fully offline on your phone. Opens in your browser.",
+  "owner": "gchq",
+  "repo": "CyberChef",
+  "category": "developer",
+  "runtime": "python",
+  "min_ram_mb": 256,
+  "min_storage_mb": 200,
+  "verified": false,
+  "play_compatible": false,
+  "offline_capable": true,
+  "execution": {
+    "mode": "webview",
+    "fallback_port": 8080,
+    "ready_regex": "Serving HTTP on ",
+    "health_path": "/"
+  },
+  "setup": {
+    "download_asset": {
+      "type": "github_release_tag",
+      "tag": "v11.7.0",
+      "file_pattern": "^CyberChef_[0-9a-f]+\\.zip$",
+      "rename_to": "CyberChef.zip",
+      "sha256": "8860c4eea8b35e6a1d2ab1ad34a207494787fdce4141f7b60b8b3837fb3a7acd"
+    },
+    "install_commands": [
+      "rm -rf www && python -m zipfile -e CyberChef.zip www && cp www/CyberChef_v11.7.0.html www/index.html && rm CyberChef.zip"
+    ]
+  },
+  "inputs": [],
+  "start": {
+    "command": "python -u -m http.server --bind 127.0.0.1 --directory www {{PORT}}"
+  },
+  "ui": {
+    "theme_color": "#1E293B",
+    "open_in": "browser"
+  }
+}

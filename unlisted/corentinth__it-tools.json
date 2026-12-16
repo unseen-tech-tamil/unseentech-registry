@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "corentinth__it-tools",
+  "name": "IT-Tools",
+  "description": "80+ handy tools in one place: QR codes, UUIDs, hashes, Base64, JSON and unit converters, and more — fully offline on your phone.",
+  "owner": "CorentinTh",
+  "repo": "it-tools",
+  "category": "developer",
+  "runtime": "node",
+  "min_ram_mb": 256,
+  "min_storage_mb": 60,
+  "verified": false,
+  "play_compatible": false,
+  "offline_capable": true,
+  "execution": {
+    "mode": "webview",
+    "fallback_port": 8080,
+    "ready_regex": "Accepting connections at https?://",
+    "health_path": "/"
+  },
+  "setup": {
+    "download_asset": {
+      "type": "github_release_tag",
+      "tag": "v2024.10.22-7ca5933",
+      "file_pattern": "^it-tools-.*\\.zip$",
+      "rename_to": "it-tools.zip",
+      "sha256": "eef276d675db6053bdc65cd8482a566785561c70eed5035a0e05b0e627b0989d"
+    },
+    "install_commands": [
+      "npm install -g serve@14.2.8",
+      "rm -rf dist && python -m zipfile -e it-tools.zip . && rm it-tools.zip"
+    ]
+  },
+  "inputs": [],
+  "start": {
+    "command": "serve -s dist -l tcp://127.0.0.1:{{PORT}} --no-clipboard --no-port-switching"
+  },
+  "ui": {
+    "theme_color": "#1E293B"
+  }
+}

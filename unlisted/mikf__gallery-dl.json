@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "mikf__gallery-dl",
+  "name": "gallery-dl",
+  "description": "Save every image from a gallery link (many image sites) to your phone. Download only what you have permission to save. Needs the internet.",
+  "owner": "mikf",
+  "repo": "gallery-dl",
+  "category": "media",
+  "runtime": "python",
+  "min_ram_mb": 256,
+  "min_storage_mb": 50,
+  "verified": false,
+  "play_compatible": false,
+  "offline_capable": false,
+  "execution": {
+    "mode": "cli",
+    "output_subdirectory": "gallery-dl"
+  },
+  "setup": {
+    "install_commands": ["pip install gallery-dl==1.32.22"]
+  },
+  "inputs": [
+    {
+      "key": "URL",
+      "label": "Gallery link",
+      "type": "url",
+      "required": true,
+      "placeholder": "https://..."
+    }
+  ],
+  "start": {
+    "command": "gallery-dl -D {{OUTPUT_DIR}} {{URL}}"
+  }
+}

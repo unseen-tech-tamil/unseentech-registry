@@ -2,6 +2,17 @@
   "schema_version": 1,
   "recipes": [
     {
+      "id": "corentinth__it-tools",
+      "name": "IT-Tools",
+      "summary": "80+ handy tools in one place: QR codes, UUIDs, hashes, Base64, JSON and unit converters, and more — fully offline on your phone.",
+      "category": "developer",
+      "runtime": "node",
+      "mode": "webview",
+      "verified": false,
+      "play_compatible": false,
+      "sha256": "556ebc15d7cca5e9a6fb864d70e3a0fb5cc98e27f845e78461a8f73cc3f82f3c"
+    },
+    {
       "id": "ffmpeg__ffmpeg",
       "name": "Extract audio",
       "summary": "Pull the sound out of a video on your phone and save it as an M4A audio file — music, a talk, a lecture.",
@@ -11,6 +22,50 @@
       "verified": true,
       "play_compatible": false,
       "sha256": "c1fee869988b2a4b464803ae373dc0c82007faf1dcbd47c82bb15e0ed927850e"
+    },
+    {
+      "id": "gchq__cyberchef",
+      "name": "CyberChef",
+      "summary": "The Cyber Swiss Army Knife: encode, decode, hash, compress and convert text and files — over 400 operations, fully offline on your phone.",
+      "category": "developer",
+      "runtime": "python",
+      "mode": "webview",
+      "verified": false,
+      "play_compatible": false,
+      "sha256": "fc73054ab8e8bf1e615d8f0577619d3e3e92bd14c92b60ef7ff0800bb8291789"
+    },
+    {
+      "id": "mikf__gallery-dl",
+      "name": "gallery-dl",
+      "summary": "Save every image from a gallery link (many image sites) to your phone.",
+      "category": "media",
+      "runtime": "python",
+      "mode": "cli",
+      "verified": false,
+      "play_compatible": false,
+      "sha256": "67e2a9b7d605abf4b2ea066b1a5f4e53af53147b9b4177f85af158406cc21366"
+    },
+    {
+      "id": "schollz__croc",
+      "name": "croc: send a file",
+      "summary": "Send a file straight to another phone or computer with a code phrase.",
+      "category": "files",
+      "runtime": "binary",
+      "mode": "cli",
+      "verified": false,
+      "play_compatible": false,
+      "sha256": "1065cc7adcaffc11b5fbf05daa3cc8b4afab8285bb0091f86a65db61ae3fce81"
+    },
+    {
+      "id": "schollz__croc-receive",
+      "name": "croc: receive a file",
+      "summary": "Receive a file sent with croc from another phone or computer: type the code phrase the sender shows.",
+      "category": "files",
+      "runtime": "binary",
+      "mode": "cli",
+      "verified": false,
+      "play_compatible": false,
+      "sha256": "55e5f185f5d078731c0c1b69253f0a789e545659ce8b29b44303e19cf37243d3"
     },
     {
       "id": "stirling-tools__stirling-pdf",
