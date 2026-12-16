@@ -38,6 +38,6 @@
     }
   ],
   "start": {
-    "command": "croc --yes --ignore-stdin --no-update-check send --code {{CODE}} {{FILE}}"
+    "command": "CROC_SECRET={{CODE}} croc --yes --ignore-stdin --no-update-check send {{FILE}}"
   }
 }
