@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "schollz__croc-receive",
   "name": "croc: receive a file",
-  "description": "Receive a file sent with croc from another phone or computer: type the code phrase the sender shows. End-to-end encrypted; needs the internet. Saved to Downloads › croc.",
+  "description": "Receive a file sent with croc from another phone or computer: type the code phrase the sender shows. End-to-end encrypted; needs the internet. Saved to Downloads › croc. Not found on mobile data? Use the same Wi-Fi as the sender, or send from the computer with: croc --relay 4.getcroc.com:9009 send FILE",
   "owner": "schollz",
   "repo": "croc",
   "category": "files",
