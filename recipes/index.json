@@ -2,6 +2,17 @@
   "schema_version": 1,
   "recipes": [
     {
+      "id": "stirling-tools__stirling-pdf",
+      "name": "Stirling PDF",
+      "summary": "Merge, split, rotate, compress and convert PDFs — the popular open-source Stirling PDF, running entirely on your phone (nothing is uploaded…",
+      "category": "pdf",
+      "runtime": "java",
+      "mode": "webview",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "a8233dcc44ded8acdf7bae15253cbb6948656af8b847a8dbdda941bb12ca6f82"
+    },
+    {
       "id": "yt-dlp__yt-dlp",
       "name": "YT-DLP Media Downloader",
       "summary": "Command-line audio/video downloader supporting thousands of media platforms.",
