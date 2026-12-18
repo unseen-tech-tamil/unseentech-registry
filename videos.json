@@ -8,5 +8,15 @@
     "recipe_id": "yt-dlp__yt-dlp",
     "github_repo": "https://github.com/yt-dlp/yt-dlp",
     "tags": ["Open Source", "Media", "Downloader"]
+  },
+  {
+    "episode": 2,
+    "title": "PDF tools — உங்க files வெளிய போகாம, free-ஆ | EP02",
+    "video_url": "https://www.youtube.com/watch?v=3PqlgYdowdw",
+    "thumbnail": "https://i.ytimg.com/vi/3PqlgYdowdw/maxresdefault.jpg",
+    "published_date": "2026-12-18",
+    "recipe_id": "stirling-tools__stirling-pdf",
+    "github_repo": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "tags": ["Open Source", "PDF", "Privacy"]
   }
 ]
