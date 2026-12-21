@@ -54,7 +54,7 @@
       "mode": "cli",
       "verified": true,
       "play_compatible": false,
-      "sha256": "fdebf6406ee7844040a9483bfa49fd275b5479b03409b6f6a522b9338247fe46"
+      "sha256": "59daf37b4796c60311c0eb89ae6f7b23801c2954ee0c8231866727d42e14c4ef"
     },
     {
       "id": "schollz__croc-receive",
@@ -65,7 +65,7 @@
       "mode": "cli",
       "verified": true,
       "play_compatible": false,
-      "sha256": "182d1360b66ad2c2cde2cbbfef40d224f62fd90d8e51d527a98264e2cdec0a5c"
+      "sha256": "7dc96935c4144d4b99ee31d263cf5fec66917ed118e29dc3147eb53e9aaf387c"
     },
     {
       "id": "tiddlywiki__tiddlywiki5",
