@@ -9,7 +9,7 @@
   "runtime": "binary",
   "min_ram_mb": 128,
   "min_storage_mb": 10,
-  "verified": false,
+  "verified": true,
   "play_compatible": false,
   "offline_capable": false,
   "execution": {

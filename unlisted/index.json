@@ -52,9 +52,9 @@
       "category": "files",
       "runtime": "binary",
       "mode": "cli",
-      "verified": false,
+      "verified": true,
       "play_compatible": false,
-      "sha256": "73f7400781817f415fd79482a0a04e659e42b9d5c1ab19cfdfff41fce492d01d"
+      "sha256": "fdebf6406ee7844040a9483bfa49fd275b5479b03409b6f6a522b9338247fe46"
     },
     {
       "id": "schollz__croc-receive",
@@ -63,9 +63,9 @@
       "category": "files",
       "runtime": "binary",
       "mode": "cli",
-      "verified": false,
+      "verified": true,
       "play_compatible": false,
-      "sha256": "87f9b4316d111d34ae20daa1a24c7f5ef90127208b162feadefb56754a333e75"
+      "sha256": "182d1360b66ad2c2cde2cbbfef40d224f62fd90d8e51d527a98264e2cdec0a5c"
     },
     {
       "id": "tiddlywiki__tiddlywiki5",
