@@ -2,6 +2,28 @@
   "schema_version": 1,
   "recipes": [
     {
+      "id": "schollz__croc",
+      "name": "croc: send a file",
+      "summary": "Send a file straight to another phone or computer with a code phrase.",
+      "category": "files",
+      "runtime": "binary",
+      "mode": "cli",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "59daf37b4796c60311c0eb89ae6f7b23801c2954ee0c8231866727d42e14c4ef"
+    },
+    {
+      "id": "schollz__croc-receive",
+      "name": "croc: receive a file",
+      "summary": "Receive a file sent with croc from another phone or computer: type the code phrase the sender shows.",
+      "category": "files",
+      "runtime": "binary",
+      "mode": "cli",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "7dc96935c4144d4b99ee31d263cf5fec66917ed118e29dc3147eb53e9aaf387c"
+    },
+    {
       "id": "stirling-tools__stirling-pdf",
       "name": "Stirling PDF",
       "summary": "Merge, split, rotate, compress and convert PDFs — the popular open-source Stirling PDF, running entirely on your phone (nothing is uploaded…",
