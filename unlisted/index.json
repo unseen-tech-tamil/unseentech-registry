@@ -26,13 +26,13 @@
     {
       "id": "gchq__cyberchef",
       "name": "CyberChef",
-      "summary": "The Cyber Swiss Army Knife: encode, decode, hash, compress and convert text and files — over 400 operations, fully offline on your phone.",
+      "summary": "The Cyber Swiss Army Knife: encode, decode, hash, compress and convert text and files — over 300 operations, fully offline on your phone.",
       "category": "developer",
       "runtime": "python",
       "mode": "webview",
-      "verified": false,
+      "verified": true,
       "play_compatible": false,
-      "sha256": "fc73054ab8e8bf1e615d8f0577619d3e3e92bd14c92b60ef7ff0800bb8291789"
+      "sha256": "5cde0241b58c72bf8919c3f8d20e81cc5a3f8163ba380a158f5edb8c63e886ff"
     },
     {
       "id": "mikf__gallery-dl",
