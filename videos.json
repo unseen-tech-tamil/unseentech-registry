@@ -18,5 +18,15 @@
     "recipe_id": "stirling-tools__stirling-pdf",
     "github_repo": "https://github.com/Stirling-Tools/Stirling-PDF",
     "tags": ["Open Source", "PDF", "Privacy"]
+  },
+  {
+    "episode": 3,
+    "title": "Big files அனுப்ப WhatsApp, Drive வேண்டாம் — croc | EP03",
+    "video_url": "https://www.youtube.com/watch?v=k5OqoMTg_3w",
+    "thumbnail": "https://i.ytimg.com/vi/k5OqoMTg_3w/maxresdefault.jpg",
+    "published_date": "2026-12-27",
+    "recipe_id": "schollz__croc",
+    "github_repo": "https://github.com/schollz/croc",
+    "tags": ["Open Source", "File Transfer", "Privacy"]
   }
 ]
