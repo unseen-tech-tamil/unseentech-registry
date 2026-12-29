@@ -2,6 +2,17 @@
   "schema_version": 1,
   "recipes": [
     {
+      "id": "gchq__cyberchef",
+      "name": "CyberChef",
+      "summary": "The Cyber Swiss Army Knife: encode, decode, hash, compress and convert text and files — over 300 operations, fully offline on your phone.",
+      "category": "developer",
+      "runtime": "python",
+      "mode": "webview",
+      "verified": true,
+      "play_compatible": false,
+      "sha256": "5cde0241b58c72bf8919c3f8d20e81cc5a3f8163ba380a158f5edb8c63e886ff"
+    },
+    {
       "id": "schollz__croc",
       "name": "croc: send a file",
       "summary": "Send a file straight to another phone or computer with a code phrase.",
