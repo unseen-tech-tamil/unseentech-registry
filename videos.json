@@ -28,5 +28,15 @@
     "recipe_id": "schollz__croc",
     "github_repo": "https://github.com/schollz/croc",
     "tags": ["Open Source", "File Transfer", "Privacy"]
+  },
+  {
+    "episode": 4,
+    "title": "UK spy agency-யோட free tool, உங்க phone-ல! — CyberChef | EP04",
+    "video_url": "https://www.youtube.com/watch?v=KSDydm2h-UA",
+    "thumbnail": "https://i.ytimg.com/vi/KSDydm2h-UA/maxresdefault.jpg",
+    "published_date": "2026-12-30",
+    "recipe_id": "gchq__cyberchef",
+    "github_repo": "https://github.com/gchq/CyberChef",
+    "tags": ["Open Source", "Developer", "Privacy"]
   }
 ]
