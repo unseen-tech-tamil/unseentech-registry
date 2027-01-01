@@ -4,13 +4,13 @@
     {
       "id": "corentinth__it-tools",
       "name": "IT-Tools",
-      "summary": "80+ handy tools in one place: QR codes, UUIDs, hashes, Base64, JSON and unit converters, and more — fully offline on your phone.",
+      "summary": "80+ handy tools in one place: QR codes, UUIDs, hashes, Base64, JSON, percentages, temperatures and more — fully offline on your phone.",
       "category": "developer",
       "runtime": "node",
       "mode": "webview",
-      "verified": false,
+      "verified": true,
       "play_compatible": false,
-      "sha256": "556ebc15d7cca5e9a6fb864d70e3a0fb5cc98e27f845e78461a8f73cc3f82f3c"
+      "sha256": "9695e10fc19a410cfa33ec77761d5ed752835e8524cc85281e467590bba278ab"
     },
     {
       "id": "ffmpeg__ffmpeg",
