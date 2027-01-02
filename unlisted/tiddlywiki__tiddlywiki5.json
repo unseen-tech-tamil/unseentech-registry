@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "tiddlywiki__tiddlywiki5",
   "name": "TiddlyWiki",
-  "description": "A personal notebook and wiki that runs fully offline on your phone: write notes, link and tag them, search everything. Your notes stay in the tool's private workspace.",
+  "description": "A personal notebook and wiki that runs fully offline on your phone: write notes, link and tag them, search everything. Your notes stay in the tool's private workspace. Opens in your browser.",
   "owner": "TiddlyWiki",
   "repo": "TiddlyWiki5",
   "category": "productivity",
@@ -29,6 +29,7 @@
     "command": "tiddlywiki wiki --listen host=127.0.0.1 port={{PORT}}"
   },
   "ui": {
-    "theme_color": "#1E293B"
+    "theme_color": "#1E293B",
+    "open_in": "browser"
   }
 }
